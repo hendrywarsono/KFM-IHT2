@@ -1,0 +1,6 @@
+{
+  "name": "Inhouse Training Hub",
+  "description": "Sistem Manajemen Inhouse Training: Penginputan Jadwal, Kalender Training, Registrasi Peserta, Rekap Presensi & Sertifikat, serta Dashboard Laporan Analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
